@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en" class="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>A1 Education Centre</title>
+  <meta name="description" content="A1 Education Centre: Empowering learners with personalized tutoring." />
+  <meta name="robots" content="index, follow" />
+  <link rel="icon" href="favicon.ico" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <button id="theme-toggle" aria-label="Toggle dark mode" class="theme-switch">🌙</button>
+
+  <header class="site-header">
+    <div class="container flex">
+      <a href="#" class="logo" aria-label="A1 Education Centre home">
+        <img src="LOGO-Liitle Elly.jpg" alt="A1 Education Centre logo" class="logo-img" loading="lazy" />
+      </a>
+      <nav aria-label="Main navigation" class="nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#courses">Courses</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="overlay"></div>
+      <div class="container hero-content">
+        <div class="network-graphic" aria-hidden="true">
+          <!-- stylized network dots -->
+         
+          <div class="node small" style="--x: -120px; --y: -60px;"></div>
+          <div class="node small" style="--x: 140px; --y: -40px;"></div>
+          <div class="node small" style="--x: -80px; --y: 100px;"></div>
+          <div class="node small" style="--x: 100px; --y: 120px;"></div>
+        </div>
+        <div class="hero-text">
+          <h1>Activating Learners, Impacting Futures</h1>
+          <p>Welcome to A1 Education Centre — where personalized tutoring meets real results. Join the community of achievers.</p>
+          <a href="#contact" class="btn">Get Started</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+  <div class="container text-center">
+    <h2>About A1 Education Centre</h2>
+    <p>We provide tailored learning paths in Mathematics, Science, and Communication. Our mission is to build confidence and mastery through consistent, student-first mentorship.</p>
+  </div>
+</section>
+
+
+    <section id="courses" class="section alt-bg">
+      <div class="container">
+        <h2>Our Courses</h2>
+        <div class="cards">
+          <div class="card">
+            <h3>Mathematics</h3>
+            <p>Logical thinking built from foundation to competition-level problem solving.</p>
+          </div>
+          <div class="card">
+            <h3>Science</h3>
+            <p>Conceptual clarity in Physics, Chemistry, and Biology with intuitive examples.</p>
+          </div>
+          <div class="card">
+            <h3>Language & Communication</h3>
+            <p>Effective expression in writing and speech for academics and beyond.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <h2>Contact & Enrollment</h2>
+        <p>Fill the form below and we’ll reach out within 24 hours.</p>
+        <div class="form-wrapper">
+          <form id="enroll-form" aria-label="Enrollment form">
+            <div class="form-row">
+              <input type="text" name="name" placeholder="Full Name" required />
+              <input type="email" name="email" placeholder="Email Address" required />
+            </div>
+            <div class="form-row">
+              <input type="text" name="phone" placeholder="Phone Number" required />
+              <input type="text" name="course" placeholder="Course Interested In" required />
+            </div>
+            <textarea name="message" placeholder="Additional details" rows="4"></textarea>
+            <button type="submit" class="btn">Submit Enrollment</button>
+            <p id="status" aria-live="polite" class="status"></p>
+          </form>
+          <div class="contact-info">
+            <h3>Reach Us</h3>
+            <p>📍 Branch 2, Bangalore, Karnataka</p>
+            <p>📞 <a href="tel:+918095628947">+91 80956 28947</a></p>
+            <p>✉️ <a href="mailto:info@a1educationcentre.com">info@a1educationcentre.com</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container flex space-between">
+      <p>&copy; <span id="year"></span> A1 Education Centre. All rights reserved.</p>
+      <div class="links">
+        <a href="#privacy">Privacy</a>
+        <a href="#terms">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
